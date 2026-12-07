@@ -49,12 +49,11 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
 
-## GitHub Stats / 数据
+## At a Glance / 一眼看
 
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=deng121200&show_icons=true&hide_title=true&hide_rank=true" alt="GitHub stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deng121200&layout=compact&hide_title=true" alt="Top languages" />
-</p>
+![Public repos](https://img.shields.io/badge/public_repos-5-blue?style=flat)
+![Release](https://img.shields.io/badge/release-published-brightgreen?style=flat)
+![Since](https://img.shields.io/badge/coding_since-2023-lightgrey?style=flat)
 
 ## Contact / 联系我
 
