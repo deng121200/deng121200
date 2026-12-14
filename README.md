@@ -40,6 +40,14 @@
 `Shell` `CI`
 [仓库](https://github.com/deng121200/oppo_oplus_realme_sm8650)
 
+**课程演示文稿与电子海报 · Course Deck & Poster** — 两门课程作业的完整交付：PPT、讲稿、创作档案与可复现源文件
+`HTML/CSS` `SlideDSL` `AI-assisted`
+[仓库](https://github.com/deng121200/new1_course_ppt_poster)
+
+**智能体协作桥 · Agent Bridge** — 让两个 AI 编码代理通过文件目录协作，不再靠人工复制粘贴传话
+`PowerShell` `Codex Hook`
+[仓库](https://github.com/deng121200/agent-bridge)
+
 ## Tech Stack / 技术栈
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -48,10 +56,12 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
 
 ## At a Glance / 一眼看
 
-![Public repos](https://img.shields.io/badge/public_repos-5-blue?style=flat)
+![Public repos](https://img.shields.io/badge/public_repos-10-blue?style=flat)
 ![Release](https://img.shields.io/badge/release-published-brightgreen?style=flat)
 ![Since](https://img.shields.io/badge/coding_since-2023-lightgrey?style=flat)
 
