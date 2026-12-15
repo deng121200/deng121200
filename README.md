@@ -32,17 +32,9 @@
 `Python` `Android`
 [桌面端](https://github.com/deng121200/Smart-Random-Picker) · [Android 端](https://github.com/deng121200/LuckyPicker-Android)
 
-**系统故障排查复盘 · System Maintenance** — Windows 桌面机睡眠后死机的完整排查与修复记录
-`Windows` `Diagnostics`
-[仓库](https://github.com/deng121200/new3_System_Maintenance)
-
 **内核自动构建 · Kernel Builder** — OPPO / OnePlus / Realme 骁龙 sm8650 系列内核自动构建
 `Shell` `CI`
 [仓库](https://github.com/deng121200/oppo_oplus_realme_sm8650)
-
-**课程演示文稿与电子海报 · Course Deck & Poster** — 两门课程作业的完整交付：PPT、讲稿、创作档案与可复现源文件
-`HTML/CSS` `SlideDSL` `AI-assisted`
-[仓库](https://github.com/deng121200/new1_course_ppt_poster)
 
 **智能体协作桥 · Agent Bridge** — 让两个 AI 编码代理通过文件目录协作，不再靠人工复制粘贴传话
 `PowerShell` `Codex Hook`
